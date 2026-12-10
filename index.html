@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | MiCaja POS</title>
+    <link rel="icon" href="images/logo.svg">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-page="index">
+<div class="sitio">
+    <header class="encabezado">
+        <a href="index.html" class="marca"><img src="images/logo.svg" alt="Logo MiCaja" width="64" height="64"><span>MiCaja<small>Punto de venta en la nube</small></span></a>
+        <div class="sesion"><a href="index.html" class="btn-mini">Iniciar sesión</a></div>
+    </header>
+    <div class="cuerpo">
+        <nav class="menu-izq" aria-label="Menú principal"><ul><li><a href="index.html" class=activo>Inicio</a></li><li><a href="planes.html">Planes</a></li><li><a href="registro.html">Registrar negocio</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
+        <main class="contenido">
+<h1>Bienvenido a MiCaja</h1>
+<p>Vende, controla tu inventario y conoce tus ganancias desde cualquier dispositivo. Sin equipo especial: solo tu celular o computadora.</p>
+<section class="tarjeta">
+<h2>Iniciar sesión</h2>
+<form id="form-login" class="validar" novalidate>
+ <p id="msg-login" class="msg" role="alert"></p>
+ <label>Correo electrónico<input type="email" id="correo" name="correo" required placeholder="tu@correo.com" autocomplete="username"></label>
+ <label>Contraseña<input type="password" id="clave" name="clave" required minlength="8" placeholder="Mínimo 8 caracteres" autocomplete="current-password"></label>
+ <button type="submit" class="btn">Entrar</button>
+ <a href="registro.html" class="btn btn-sec">Registrar mi negocio</a>
+</form></section>
+        </main>
+        <aside class="menu-der"><h2>Ayuda</h2><ul><li><a href="contacto.html">Soporte</a></li><li><a href="planes.html">Precios</a></li></ul><h2>Demo</h2><p class="nota">Correo: demo@micaja.mx<br>Clave: Demo1234</p></aside>
+    </div>
+    <footer class="pie">© 2026 MiCaja POS · Proyecto Integrador · Aplicaciones Web</footer>
+</div>
+<script src="scripts/app.js"></script>
+</body>
+</html>

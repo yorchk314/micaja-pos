@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | MiCaja POS</title>
+    <link rel="icon" href="images/logo.svg">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-page="productos" data-privada="1">
+<div class="sitio">
+    <header class="encabezado">
+        <a href="dashboard.html" class="marca"><img src="images/logo.svg" alt="Logo MiCaja" width="64" height="64"><span>MiCaja<small>Punto de venta en la nube</small></span></a>
+        <div class="sesion"><span id="usuario"></span> <a href="#" id="salir" class="btn-mini">Salir</a></div>
+    </header>
+    <div class="cuerpo">
+        <nav class="menu-izq" aria-label="Menú principal"><ul><li><a href="dashboard.html">Panel</a></li><li><a href="ventas.html">Vender</a></li><li><a href="productos.html" class=activo>Productos</a></li><li><a href="clientes.html">Clientes</a></li><li><a href="reportes.html">Reportes</a></li></ul></nav>
+        <main class="contenido">
+<h1>Productos e inventario</h1>
+<form id="form-prod" class="validar" novalidate>
+<p id="msg-prod" class="msg" role="alert"></p>
+<fieldset><legend>Nuevo producto</legend>
+ <label>SKU<input type="text" name="sku" required pattern="[A-Z]{3}-[0-9]{3}" title="Formato ABC-123 (3 letras mayúsculas, guion, 3 números)" placeholder="ABC-123"></label>
+ <label>Nombre<input type="text" name="nombre" required minlength="3" maxlength="40"></label>
+ <label>Categoría<select name="cat" required><option value="">Selecciona...</option><option>Bebidas</option><option>Botanas</option><option>Abarrotes</option><option>Papelería</option><option>Otros</option></select></label>
+ <label>Precio (MXN, con IVA)<input type="number" name="precio" required min="0.5" max="99999" step="0.01"></label>
+ <label>Existencia<input type="number" name="stock" required min="0" max="99999" step="1"></label>
+ <button type="submit" class="btn">Guardar</button>
+</fieldset>
+</form>
+<label>Filtrar<input type="search" id="filtro" placeholder="Buscar en inventario"></label>
+<div class="tabla-wrap"><table><thead><tr><th>SKU</th><th>Producto</th><th>Categoría</th><th>Precio</th><th>Stock</th><th></th></tr></thead><tbody id="tb-prod"></tbody></table></div>
+        </main>
+        <aside class="menu-der"><h2>Atajos</h2><ul><li><a href="ventas.html">+ Nueva venta</a></li><li><a href="productos.html">+ Producto</a></li><li><a href="clientes.html">+ Cliente</a></li></ul><h2>Consejo</h2><p class="nota">Revisa tu stock bajo antes de abrir el negocio.</p></aside>
+    </div>
+    <footer class="pie">© 2026 MiCaja POS · Proyecto Integrador · Aplicaciones Web</footer>
+</div>
+<script src="scripts/app.js"></script>
+</body>
+</html>

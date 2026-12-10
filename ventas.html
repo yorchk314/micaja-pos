@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vender | MiCaja POS</title>
+    <link rel="icon" href="images/logo.svg">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-page="ventas" data-privada="1">
+<div class="sitio">
+    <header class="encabezado">
+        <a href="dashboard.html" class="marca"><img src="images/logo.svg" alt="Logo MiCaja" width="64" height="64"><span>MiCaja<small>Punto de venta en la nube</small></span></a>
+        <div class="sesion"><span id="usuario"></span> <a href="#" id="salir" class="btn-mini">Salir</a></div>
+    </header>
+    <div class="cuerpo">
+        <nav class="menu-izq" aria-label="Menú principal"><ul><li><a href="dashboard.html">Panel</a></li><li><a href="ventas.html" class=activo>Vender</a></li><li><a href="productos.html">Productos</a></li><li><a href="clientes.html">Clientes</a></li><li><a href="reportes.html">Reportes</a></li></ul></nav>
+        <main class="contenido">
+<h1>Punto de venta</h1>
+<div class="pos">
+<section>
+ <h2>Catálogo</h2>
+ <label>Buscar producto<input type="search" id="buscar" placeholder="Nombre o SKU"></label>
+ <div id="catalogo" class="catalogo"></div>
+</section>
+<section>
+ <h2>Carrito</h2>
+ <div class="tabla-wrap"><table><thead><tr><th>Producto</th><th>Cant.</th><th>Importe</th><th></th></tr></thead><tbody id="tb-carrito"></tbody></table></div>
+ <p class="totales">Subtotal: <b id="t-sub">$0.00</b> · IVA 16%: <b id="t-iva">$0.00</b><br>Total: <b id="t-total" class="grande">$0.00</b></p>
+ <form id="form-cobro" class="validar" novalidate>
+  <p id="msg-cobro" class="msg" role="alert"></p>
+  <label>Método de pago<select name="metodo" id="metodo" required><option value="Efectivo">Efectivo</option><option value="Tarjeta">Tarjeta</option><option value="Transferencia">Transferencia</option></select></label>
+  <label id="lbl-recibido">Efectivo recibido<input type="number" name="recibido" id="recibido" min="0" step="0.01"></label>
+  <p>Cambio: <b id="t-cambio">$0.00</b></p>
+  <button type="submit" class="btn">Cobrar</button>
+  <button type="button" id="vaciar" class="btn btn-sec">Vaciar</button>
+ </form>
+</section>
+</div>
+        </main>
+        <aside class="menu-der"><h2>Atajos</h2><ul><li><a href="ventas.html">+ Nueva venta</a></li><li><a href="productos.html">+ Producto</a></li><li><a href="clientes.html">+ Cliente</a></li></ul><h2>Consejo</h2><p class="nota">Revisa tu stock bajo antes de abrir el negocio.</p></aside>
+    </div>
+    <footer class="pie">© 2026 MiCaja POS · Proyecto Integrador · Aplicaciones Web</footer>
+</div>
+<script src="scripts/app.js"></script>
+</body>
+</html>

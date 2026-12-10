@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes | MiCaja POS</title>
+    <link rel="icon" href="images/logo.svg">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-page="clientes" data-privada="1">
+<div class="sitio">
+    <header class="encabezado">
+        <a href="dashboard.html" class="marca"><img src="images/logo.svg" alt="Logo MiCaja" width="64" height="64"><span>MiCaja<small>Punto de venta en la nube</small></span></a>
+        <div class="sesion"><span id="usuario"></span> <a href="#" id="salir" class="btn-mini">Salir</a></div>
+    </header>
+    <div class="cuerpo">
+        <nav class="menu-izq" aria-label="Menú principal"><ul><li><a href="dashboard.html">Panel</a></li><li><a href="ventas.html">Vender</a></li><li><a href="productos.html">Productos</a></li><li><a href="clientes.html" class=activo>Clientes</a></li><li><a href="reportes.html">Reportes</a></li></ul></nav>
+        <main class="contenido">
+<h1>Clientes</h1>
+<form id="form-cli" class="validar" novalidate>
+<p id="msg-cli" class="msg" role="alert"></p>
+<fieldset><legend>Nuevo cliente</legend>
+ <label>Nombre<input type="text" name="nombre" required pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,60}" title="Solo letras y espacios"></label>
+ <label>Teléfono<input type="tel" name="tel" required pattern="[0-9]{10}" maxlength="10" title="10 dígitos"></label>
+ <label>Correo (opcional)<input type="email" name="correo"></label>
+ <button type="submit" class="btn">Guardar</button>
+</fieldset></form>
+<div class="tabla-wrap"><table><thead><tr><th>Nombre</th><th>Teléfono</th><th>Correo</th><th></th></tr></thead><tbody id="tb-cli"></tbody></table></div>
+        </main>
+        <aside class="menu-der"><h2>Atajos</h2><ul><li><a href="ventas.html">+ Nueva venta</a></li><li><a href="productos.html">+ Producto</a></li><li><a href="clientes.html">+ Cliente</a></li></ul><h2>Consejo</h2><p class="nota">Revisa tu stock bajo antes de abrir el negocio.</p></aside>
+    </div>
+    <footer class="pie">© 2026 MiCaja POS · Proyecto Integrador · Aplicaciones Web</footer>
+</div>
+<script src="scripts/app.js"></script>
+</body>
+</html>

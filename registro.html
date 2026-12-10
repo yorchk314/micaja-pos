@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro | MiCaja POS</title>
+    <link rel="icon" href="images/logo.svg">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-page="registro">
+<div class="sitio">
+    <header class="encabezado">
+        <a href="index.html" class="marca"><img src="images/logo.svg" alt="Logo MiCaja" width="64" height="64"><span>MiCaja<small>Punto de venta en la nube</small></span></a>
+        <div class="sesion"><a href="index.html" class="btn-mini">Iniciar sesión</a></div>
+    </header>
+    <div class="cuerpo">
+        <nav class="menu-izq" aria-label="Menú principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="planes.html">Planes</a></li><li><a href="registro.html" class=activo>Registrar negocio</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
+        <main class="contenido">
+<h1>Registrar mi negocio</h1>
+<form id="form-registro" class="validar" novalidate>
+<p id="msg-reg" class="msg" role="alert"></p>
+<fieldset><legend>Datos del negocio</legend>
+ <label>Nombre del negocio<input type="text" name="negocio" required minlength="3" maxlength="60" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ0-9 .\-]{3,60}" title="3 a 60 caracteres: letras, números, espacio, punto o guion"></label>
+ <label>Giro<select name="giro" required><option value="">Selecciona...</option><option>Abarrotes</option><option>Papelería</option><option>Restaurante / Fonda</option><option>Estética</option><option>Ropa y accesorios</option><option>Otro</option></select></label>
+ <label>RFC (opcional)<input type="text" name="rfc" maxlength="13" pattern="([A-ZÑ&amp;]{3,4}[0-9]{6}[A-Z0-9]{3})?" title="RFC válido en mayúsculas, ej. XAXX010101000" placeholder="XAXX010101000"></label>
+</fieldset>
+<fieldset><legend>Datos del responsable</legend>
+ <label>Nombre completo<input type="text" name="nombre" required pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{5,60}" title="Solo letras y espacios (5 a 60)"></label>
+ <label>Correo electrónico<input type="email" name="correo" required></label>
+ <label>Teléfono (10 dígitos)<input type="tel" name="tel" required pattern="[0-9]{10}" maxlength="10" title="Escribe 10 dígitos, sin espacios"></label>
+ <label>Contraseña<input type="password" name="clave" id="reg-clave" required pattern="(?=.*[0-9])(?=.*[A-Za-z]).{8,}" title="Mínimo 8 caracteres con letras y números"></label>
+ <label>Confirmar contraseña<input type="password" name="clave2" id="reg-clave2" required></label>
+</fieldset>
+<fieldset><legend>Plan</legend>
+ <label class="inline"><input type="radio" name="plan" value="gratis" checked> Gratis</label>
+ <label class="inline"><input type="radio" name="plan" value="negocio"> Negocio</label>
+ <label class="inline"><input type="radio" name="plan" value="pro"> Pro</label>
+</fieldset>
+<label class="inline"><input type="checkbox" name="terminos" required> Acepto los términos y el aviso de privacidad</label>
+<button type="submit" class="btn">Crear cuenta</button>
+<button type="reset" class="btn btn-sec">Limpiar</button>
+</form>
+        </main>
+        <aside class="menu-der"><h2>Ayuda</h2><ul><li><a href="contacto.html">Soporte</a></li><li><a href="planes.html">Precios</a></li></ul><h2>Demo</h2><p class="nota">Correo: demo@micaja.mx<br>Clave: Demo1234</p></aside>
+    </div>
+    <footer class="pie">© 2026 MiCaja POS · Proyecto Integrador · Aplicaciones Web</footer>
+</div>
+<script src="scripts/app.js"></script>
+</body>
+</html>
